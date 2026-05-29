@@ -1,0 +1,157 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Header */
+A{
+    text-decoration: none;
+}
+header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #800000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #800000;
+    margin-bottom: 10px;
+    :visited {
+        color: #800000
+    }
+}
+
+nav a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: #800000;
+}
+
+/* Projects Page */
+.projects-page {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.project {
+    margin-bottom: 100px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.project.reverse {
+    flex-direction: row-reverse;
+}
+
+.project-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+}
+
+.project-image {
+    flex: 1;
+    overflow: hidden;
+    border: 2px solid #800000;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.project-image:hover {
+    transform: scale(1.03);
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    flex: 1;
+}
+
+.project-info h2 {
+    color: #800000;
+    font-size: 42px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.project-info p {
+    font-size: 18px;
+    color: #ccc;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .project,
+    .project.reverse {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .project-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .project-image {
+        max-width: 100%;
+    }
+    
+    .header-container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+    
+    .main-nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .project-info h2 {
+        font-size: 32px;
+    }
+    
+    .main-nav {
+        gap: 15px;
+        font-size: 15px;
+    }
+}

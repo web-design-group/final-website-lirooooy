@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+A{
+    text-decoration: none;
+}
+header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #800000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #800000;
+    margin-bottom: 10px;
+   text-decoration: none;
+   :visited {
+        color: #800000
+    }
+}
+
+nav a {
+    color: #bbb;
+    text-decoration: none;
+ 
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+   
+}
+
+nav a:hover, nav a.active {
+    color: #800000;
+}
+
+/* Hero */
+.hero {
+    background: #0a0a0a;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 120px;
+    font-weight: 700;
+    color: #800000;
+    letter-spacing: 8px;
+}
+
+/* Команда */
+.team {
+    padding: 100px 0;
+    background: #111;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.team-image img {
+    width: 100%;
+    border: 2px solid #800000;
+}
+
+.team-info h2 {
+    color: #800000;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* Описание */
+.about {
+    padding: 100px 0;
+    background: #0a0a0a;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.characters {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.characters img {
+    width: 100%;
+    max-width: 260px;
+    height: 420px;
+    object-fit: cover;
+    border: 2px solid #800000;
+    transition: transform 0.4s;
+}
+
+.characters img:hover {
+    transform: scale(1.05);
+}
+
+/* Глобус */
+.globe {
+    padding: 80px 0;
+    background: #111;
+    text-align: center;
+}
+
+.globe-content img {
+    max-width: 100%;
+    margin-bottom: 40px;
+}
+
+.btn-red {
+    display: inline-block;
+    background: #000000;
+    color: white;
+    padding: 16px 48px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+    margin-bottom: 30px;
+    border: 2px solid #800000;
+}
+
+.btn-red:hover {
+    transform: translateY(-5px);
+    border-color: #800000;
+}
+
+.globe-text {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Адаптив */
+@media (max-width: 992px) {
+    .team-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .hero-title {
+        font-size: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav a {
+        margin-left: 15px;
+        font-size: 15px;
+    }
+    
+    .characters {
+        flex-direction: column;
+        align-items: center;
+    }
+}

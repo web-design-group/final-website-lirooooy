@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - ATAMI</title>
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+
+    <div class="background-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+        <div class="shape shape4"></div>
+        <div class="shape shape5"></div>
+        <div class="shape shape6"></div>
+    </div>
+
+    <div class="plus plus1">+</div>
+    <div class="plus plus2">+</div>
+    <div class="plus plus3">+</div>
+    <div class="plus plus4">+</div>
+
+    <div class="logo-container">
+        <!-- Кнопка закрытия -->
+        <button class="close-btn" id="close-btn">✕</button>
+
+        <div class="logo">ATAMI</div>
+        
+        <nav class="nav-menu">
+            <a href="#" class="nav-item active">Главная</a>
+            <a href="index.html" class="nav-item">Блог</a>
+            <a href="index2.html" class="nav-item">Проекты</a>
+            <a href="index3.html" class="nav-item">О нас</a>
+            <a href="index4.html" class="nav-item">Магазин</a>
+            <a href="index5.html" class="nav-item">Поддержка</a>
+        </nav>
+    </div>
+
+    <footer>
+        ©Atami all rights reserved
+    </footer>
+
+    <script>
+        // Закрытие меню по клику на крестик
+        document.getElementById('close-btn').addEventListener('click', () => {
+            window.history.back(); // Возвращает на предыдущую страницу
+        });
+    </script>
+
+</body>
+</html>
